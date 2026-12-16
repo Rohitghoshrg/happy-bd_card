@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=Happy%20Birthday%20Card%20%F0%9F%8E%81&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20birthday%20gift%20wrapped%20in%20stardust&descSize=17&descAlignY=72" alt="Happy Birthday Card 🎁"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,50:FF4B2B,100:FFD93D&height=170&section=header&text=Happy%20Birthday%20Card%20%F0%9F%8E%81&fontSize=46&fontColor=ffffff&animation=twinkling&desc=A%20birthday%20gift%20wrapped%20in%20stardust&descSize=17&descAlignY=72" alt="Happy Birthday Card 🎁"/>
 </p>
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
-<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
 
 
 <p align="center">
@@ -13,9 +11,9 @@
 </p>
 
 ## 🌍 Overview
-A simple and special **Happy Birthday Website** made with ❤️ — a creative gift to celebrate a friend's birthday online. Simple, unique, and filled with festive, starry vibes. ✨
+A simple and special **Happy Birthday Website** made with ❤️ — a creative gift to celebrate a friend's birthday online. Simple, unique, and filled with festive, starry vibes. 
 
-> 🌠 *"It's more than just code — it's happiness wrapped in a webpage!"*
+>  *"It's more than just code — it's happiness wrapped in a webpage!"*
 
 ## ☄️ Highlights
 - 🎀 Creative birthday gift experience
@@ -36,10 +34,9 @@ git clone https://github.com/Rohitghoshrg/happy-bd_card.git
 # open index.html in your browser
 ```
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -47,5 +44,5 @@ git clone https://github.com/Rohitghoshrg/happy-bd_card.git
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF416C,50:FF4B2B,100:FFD93D&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
